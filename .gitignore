@@ -1,0 +1,19 @@
+# Секреты
+.env
+.claude/settings.local.json
+
+# Данные и рантайм
+cache.db
+.bot.lock
+*.log
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# IDE
+.vscode/
+.idea/
