@@ -22,7 +22,7 @@ except ImportError:
 _groq   = AsyncGroq(api_key=os.getenv("GROQ_API_KEY", ""))
 _gemini = genai.Client(api_key=os.getenv("GEMINI_API_KEY", ""))
 
-GROQ_MODEL   = "llama-3.3-70b-versatile"
+GROQ_MODEL   = "openai/gpt-oss-120b"
 GEMINI_MODEL = "gemini-2.5-flash"
 
 log = logging.getLogger(__name__)
