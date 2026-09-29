@@ -1,0 +1,9 @@
+services:
+  dadata-bot:
+    build: .
+    container_name: dadata-bot
+    restart: always
+    env_file:
+      - .env
+    volumes:
+      - ./cache.db:/app/cache.db
